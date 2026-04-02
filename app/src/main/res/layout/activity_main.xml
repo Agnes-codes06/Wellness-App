@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#DCB8D2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health and Wellness App"
+            android:textColor="@color/white"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:textSize="35sp"
+            android:id="@+id/title"
+            android:layout_marginTop="30dp"
+            android:textAlignment="center"
+
+
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:src="@drawable/image2"
+            android:layout_margin="20dp"
+            android:id="@+id/image"
+            android:scaleType="centerCrop"
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:backgroundTint="#EFDADA"
+            android:text="Healthy Recipes"
+            android:id="@+id/recipes"
+            android:fontFamily="sans-serif-light"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+
+
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:text="Nutrition Advice"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textSize="30sp"
+            android:backgroundTint="#EFDADA"
+            android:id="@+id/advice"
+            android:textColor="@color/black"
+
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:text="Meditation"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textSize="30sp"
+            android:backgroundTint="#EFDADA"
+            android:id="@+id/meditation"
+            android:textColor="@color/black"
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:text="Hydration Alert"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textSize="30sp"
+            android:backgroundTint="#EFDADA"
+            android:id="@+id/hydration"
+            android:textColor="@color/black"
+
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:textSize="30sp"
+            android:text="Start Exercise"
+            android:fontFamily="sans-serif-condensed-light"
+            android:backgroundTint="#EFDADA"
+            android:id="@+id/exercise"
+            android:textColor="@color/black"
+
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:textSize="30sp"
+            android:backgroundTint="#EFDADA"
+            android:fontFamily="sans-serif-condensed-light"
+            android:text="Daily Motivation"
+            android:id="@+id/motivation"
+            android:textColor="@color/black"
+
+
+            />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </LinearLayout>
+
+
+
+</ScrollView>
