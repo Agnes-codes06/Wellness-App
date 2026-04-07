@@ -16,7 +16,7 @@
         android:textSize="30sp"
         android:layout_marginTop="20dp"
         android:textAlignment="center"
-        android:textColor="#000000"
+        android:textColor="#040404"
 
 
         />
@@ -26,8 +26,29 @@
         android:layout_height="200dp"
         android:layout_margin="20dp"
         android:scaleType="centerCrop"
-        android:src="@drawable/image5"
+        android:src="@drawable/img_5"
 
         />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nutrition Advice 🥗"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#66BB6A"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="A balanced diet is essential for maintaining good health and supporting your daily activities. Try to include a variety of fruits, vegetables, whole grains, lean proteins, and healthy fats in your meals. These foods provide the nutrients your body needs for energy, immunity, and proper brain function. Avoid skipping meals and try to limit highly processed foods that contain excessive sugar or salt. Planning your meals ahead of time can help you make healthier choices and maintain steady energy levels throughout the day."
+        android:textSize="16sp"
+        android:textColor="#444444"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="16dp"/>
 
 </LinearLayout>

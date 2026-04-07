@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StartExercise">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="30sp"
+        android:text="Start Excercise"
+        android:layout_marginTop="20dp"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+
+
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:src="@drawable/img_6"
+        android:scaleType="centerCrop"
+        android:layout_margin="20dp"
+
+        />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Start Exercise 🏃"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FF7043"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Regular physical activity plays an important role in maintaining both physical and mental health. Exercise helps strengthen your heart, improve circulation, boost your mood, and increase your energy levels. You do not need intense workouts to stay healthy. Simple activities like walking, stretching, yoga, or light jogging can make a big difference when done consistently. Aim for at least 20–30 minutes of movement each day to support a healthier and more active lifestyle."
+        android:textSize="16sp"
+        android:textColor="#444444"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="16dp"/>
+
+</LinearLayout>

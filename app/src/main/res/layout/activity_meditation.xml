@@ -27,9 +27,32 @@
     <ImageView
         android:layout_width="wrap_content"
         android:layout_height="200dp"
-        android:src="@drawable/image1"
+        android:src="@drawable/img_4"
         android:scaleType="centerCrop"
 
         />
+
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mindful Meditation 🧘"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#7E57C2"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Meditation is a powerful way to calm your mind and reduce stress. Taking even five minutes each day to focus on your breathing can help improve your mental clarity and emotional balance. Find a quiet space, sit comfortably, close your eyes, and slowly breathe in through your nose and out through your mouth. Allow your thoughts to pass without judging them. Regular meditation practice can improve sleep quality, increase concentration, and promote a sense of inner peace."
+        android:textSize="16sp"
+        android:textColor="#444444"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="16dp"/>
 
 </LinearLayout>

@@ -16,20 +16,64 @@
         android:layout_marginTop="20dp"
         android:text="Healthy Recipes"
         android:textAlignment="center"
-        android:textColor="#0B0B0B"
+        android:textColor="#00960A"
 
+
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simple, nutritious meals for everyday living"
+        android:textAlignment="center"
+        android:textColor="#18857B"
 
         />
 
     <ImageView
         android:layout_width="wrap_content"
         android:layout_height="200dp"
-        android:src="@drawable/image5"
+        android:src="@drawable/img_1"
         android:layout_margin="20dp"
         android:scaleType="centerCrop"
 
 
         />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Healthy recipes focus on nourishing the body with balanced, wholesome ingredients like vegetables, fruits, lean proteins, and whole grains. They are designed to provide essential nutrients, support energy levels, and promote overall well-being while still being simple and delicious."
+        android:textSize="15sp"
+        android:fontFamily="sans-serif-medium"
+
+        />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textColor="#0D2EE7"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif-condensed-medium"
+
+        android:text="KEY POINT"
+
+
+        />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:textColor="#050101"
+        android:fontFamily="sans-serif"
+        android:text="• Balanced in protein, carbs, and healthy fats\n• Low in processed foods and added sugars\n• Supports energy, immunity, and overall health\n• Easy to prepare and time-saving"
+
+        />
+
+
 
 
 
